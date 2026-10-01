@@ -1,6 +1,6 @@
 **Transformers & LLMs**
 
-- [Home](Home.md)
+- [Home](Home)
 - [1. Class Overview](01-Class-Overview.md)
 - [2. Timeline](02-Timeline.md)
 - [3. Tokenization](03-Tokenization.md)
